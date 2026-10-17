@@ -1,6 +1,6 @@
 # 📝 Мини-сервис заметок (Notes API)
 
-RESTful API заметок на **Symfony 7** + минимальный UI на **React** + **Docker** + **Swagger** + **PHPUnit**.
+RESTful API заметок на **Symfony 7** + минимальный UI на **React** + **Docker** + **Swagger**.
 
 ## Стек
 
