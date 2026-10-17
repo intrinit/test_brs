@@ -1,0 +1,23 @@
+services:
+    backend:
+        build: ./backend
+        container_name: notes-backend
+        ports:
+            - "8080:80"
+        environment:
+            APP_ENV: prod
+            APP_SECRET: ${APP_SECRET:-please-change-me-in-production}
+        volumes:
+            - notes_db:/var/www/html/var
+        restart: unless-stopped
+
+    frontend:
+        build: ./frontend
+        container_name: notes-frontend
+        ports:
+            - "3000:80"
+        depends_on:
+            - backend
+        restart: unless-stopped
+volumes:
+    notes_db:

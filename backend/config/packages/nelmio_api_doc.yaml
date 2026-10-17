@@ -1,0 +1,9 @@
+nelmio_api_doc:
+    areas:
+        path_patterns:
+            - ^/api(?!/doc)
+    documentation:
+        info:
+            title: Notes API
+            description: Мини-сервис заметок (Symfony + Doctrine + SQLite)
+            version: 1.0.0
