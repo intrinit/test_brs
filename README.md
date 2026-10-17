@@ -8,7 +8,6 @@ RESTful API заметок на **Symfony 7** + минимальный UI на *
 |------|-----------|
 | Backend | PHP 8.3, Symfony 7, Doctrine ORM, SQLite |
 | Frontend | React 18, Vite, Nginx |
-| Тесты | PHPUnit (symfony/phpunit-bridge) |
 | Документация | Swagger UI (NelmioApiDocBundle) |
 | Инфраструктура | Docker, Docker Compose |
 
